@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+numpy
+opencv-python
+face_recognition
+sqlalchemy
+python-jose[cryptography]
+passlib[bcrypt]
+pillow
+deepface
